@@ -1,0 +1,94 @@
+<html>
+  <head>
+    <title>Vepp - About</title>
+    <link rel="stylesheet" href="style.css" />
+    <script
+      src="https://cdn.jsdelivr.net/npm/annyang@3/dist/annyang.iife.min.js"
+      defer
+    ></script>
+    <script src="about.js" defer></script>
+    <script src="audio.js" defer></script>
+  </head>
+
+  <body>
+    <header class="bar">
+      <h1>About VEPP</h1>
+    </header>
+
+    <nav id="main-nav">
+      <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="priority.html">Priority List</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+
+    <div id="main-container">
+      <div class="content-box about-box">
+        <h2>Problem</h2>
+        <p>
+          IT staff who are responsible for fixing vulnerabilities at their
+          schools struggle to decide which to prioritize fixing first. CISA's
+          Known Exploited Vulnerability (KEV) catalog provides a credible list
+          of flaws that attackers are currently using. However, it has over
+          1,700 entries that are continually updated and added to. The catalog
+          is a general catalog and is not specifically for schools, so this list
+          would be inefficient for IT teams. Making this more efficient will
+          mean more time for a fix to be done.
+        </p>
+      </div>
+
+      <div class="content-box about-box">
+        <h2>Stakeholders</h2>
+        <p>
+          The primary stakeholders are school IT staff, as they care about
+          knowing which fixes matter most for the products they have, and time
+          is valuable. The secondary stakeholders are teachers, staff, students,
+          parents, and administrators. Teachers and students care about no
+          disruptions to their learning, and school administrators are
+          considered responsible. Everyone in the school system's data and
+          records is at risk as well
+        </p>
+      </div>
+
+      <div class="content-box about-box">
+        <h2>What to Expect</h2>
+        <ul>
+          <li>Flagged items to filter from the watchlist</li>
+          <li>Fix priority</li>
+          <li>Track what's been fixed</li>
+        </ul>
+      </div>
+      <div class="content-box about-box">
+        <h2>Information Problem</h2>
+        <p>
+          Vulnerability Education Patch Priority (VEPP) takes the catalog and
+          makes it into a ranked to-do list for the school. IT staff save the
+          watchlist of the vendors and products that they use, and is stored in
+          a database. The server fetches the CISA feed, parses the data, filters
+          the entries matching the watchlist, and ranks them. Once the staff
+          patches the vulnerability, they can mark it as fixed, and it is saved
+          to the database. The large catalog essentially becomes condensed into
+          a smaller priority list.
+        </p>
+      </div>
+    </div>
+
+    <!-- audio box -->
+    <br />
+    <div id="audio-box">
+      <h2>In this web page there are options to Navigate using Audio!</h2>
+      <p>Ensure your Mic is enabled to be able to use this feature</p>
+      <ul>
+        <li>
+          Navigate to a Different page
+          <ul>
+            <li>Say: <strong>Navigate to &lt;page&gt;</strong></li>
+          </ul>
+        </li>
+      </ul>
+      <button type="button" onclick="ListenOn()">Turn On Listening</button>
+      <button type="button" onclick="ListenOff()">Turn Off Listening</button>
+    </div>
+  </body>
+</html>

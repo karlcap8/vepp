@@ -1,0 +1,88 @@
+<html>
+  <head>
+    <title>Vepp - Priority List</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js" defer></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/annyang@3/dist/annyang.iife.min.js"
+      defer
+    ></script>
+    <script src="priority.js" defer></script>
+    <script src="audio.js" defer></script>
+  </head>
+
+  <body>
+    <header class="bar">
+      <h1>Vulnerability Education Patch Priority (VEPP)</h1>
+    </header>
+
+    <nav id="main-nav">
+      <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="priority.html">Priority List</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+
+    <div id="data-area">
+      <div class="content-box data-card">
+        <p>"To-fix" in the Catalog</p>
+        <p class="data-number" id="catalogCount"></p>
+      </div>
+      <div class="content-box data-card">
+        <p>Last Updated</p>
+        <p class="data-number" id="lastUpdated"></p>
+      </div>
+      <div class="content-box data-card">
+        <p>Progress</p>
+        <p class="data-number" id="progress"></p>
+      </div>
+    </div>
+
+    <div id="main-container">
+      <aside id="watchlist-box" class="content-box">
+        <h2>Watchlist</h2>
+        <div id="watchlistItems"></div>
+        <form
+          onsubmit="
+            addItem();
+            return false;
+          "
+        >
+          <p>Add a vendor/product</p>
+          <input type="text" id="watchInput" required />
+          <br />
+          <input type="submit" value="SAVE" />
+        </form>
+      </aside>
+
+      <div id="content-area" class="content-box">
+        <h2>Priority List</h2>
+        <div id="priorityArea"></div>
+      </div>
+    </div>
+
+    <div id="chart-area" class="content-box">
+      <h2>Vulnerabilities by Vendors</h2>
+      <div id="chartDiv">
+        <canvas id="vendorChart"></canvas>
+      </div>
+    </div>
+    <!-- audio box -->
+    <br />
+    <div id="audio-box">
+      <h2>In this web page there are options to Navigate using Audio!</h2>
+      <p>Ensure your Mic is enabled to be able to use this feature</p>
+      <ul>
+        <li>
+          Navigate to a Different page
+          <ul>
+            <li>Say: <strong>Navigate to &lt;page&gt;</strong></li>
+          </ul>
+        </li>
+      </ul>
+      <button type="button" onclick="ListenOn()">Turn On Listening</button>
+      <button type="button" onclick="ListenOff()">Turn Off Listening</button>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,90 @@
+<html>
+  <head>
+    <title>Vepp - Home</title>
+    <link rel="stylesheet" href="style.css" />
+    <script
+      src="https://cdn.jsdelivr.net/npm/annyang@3/dist/annyang.iife.min.js"
+      defer
+    ></script>
+    <script src="home.js" defer></script>
+    <script src="audio.js" defer></script>
+  </head>
+
+  <body>
+    <header class="bar">
+      <h1>Vulnerability Education Patch Priority (VEPP)</h1>
+    </header>
+
+    <nav id="main-nav">
+      <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="priority.html">Priority List</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+
+    <h2>How to use VEPP</h2>
+    <div id="steps-area">
+      <div class="content-box step-card">
+        <p>STEP 1</p>
+        <h3>Build watchlist</h3>
+      </div>
+      <div class="content-box step-card">
+        <p>STEP 2</p>
+        <h3>Read the priority list</h3>
+      </div>
+      <div class="content-box step-card">
+        <p>STEP 3</p>
+        <h3>Fix vulnerability</h3>
+      </div>
+      <div class="content-box step-card">
+        <p>STEP 4</p>
+        <h3>Mark Item as fixed</h3>
+      </div>
+    </div>
+
+    <div id="button-area">
+      <button
+        class="priority-button"
+        type="button"
+        onclick="window.location.href = 'priority.html'"
+      >
+        Go to Priority List
+      </button>
+    </div>
+    <div class="content-box">
+      <h2>FAQs</h2>
+      <h3>How often does the data update?</h3>
+      <p>
+        The data updates whenever CISA's Know Exploited Vulnerabilities (KEV)
+        catalog updates itself, which is typically whenever there is a new
+        vulnerability that needs to be added. The page itself updates live
+        though as it pulles straight from the API.
+      </p>
+      <h3>What does "Mark as Fixed" do?</h3>
+      <p>
+        It only saves what you self-reported as fixed. It doesn't fix anything
+        itself, it just saves you marking it to a table in the database.
+      </p>
+      <h3>Will there be more updates to VEPP in the future?</h3>
+      <p>Yes. This is an initial release version and has areas of expansion.</p>
+    </div>
+
+    <!-- audio box -->
+    <br />
+    <div id="audio-box">
+      <h2>In this web page there are options to Navigate using Audio!</h2>
+      <p>Ensure your Mic is enabled to be able to use this feature</p>
+      <ul>
+        <li>
+          Navigate to a Different page
+          <ul>
+            <li>Say: <strong>Navigate to &lt;page&gt;</strong></li>
+          </ul>
+        </li>
+      </ul>
+      <button type="button" onclick="ListenOn()">Turn On Listening</button>
+      <button type="button" onclick="ListenOff()">Turn Off Listening</button>
+    </div>
+  </body>
+</html>

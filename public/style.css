@@ -1,0 +1,235 @@
+body {
+  background-color: ivory;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.bar {
+  text-align: center;
+  background-color: antiquewhite;
+  color: black;
+  padding: 2px;
+  border-radius: 10px;
+  margin: 15px;
+}
+
+#main-nav {
+  background-color: cornflowerblue;
+  text-align: center;
+  border-radius: 10px;
+  margin: 15px;
+  padding: 1px;
+}
+
+#main-nav li {
+  display: inline-block;
+  position: relative;
+  padding: 5px;
+}
+
+#main-nav ul li a {
+  color: black;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 20px;
+}
+
+#main-nav li:hover {
+  background-color: azure;
+}
+
+.content-box {
+  background-color: white;
+  border: 2px solid silver;
+  padding: 5px;
+  border-radius: 10px;
+  margin: 5px;
+}
+
+#main-container {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+/* priority page */
+#content-area {
+  flex: 3;
+}
+
+#watchlist-box {
+  flex: 1;
+}
+
+/* cards */
+#data-area {
+  display: flex;
+}
+
+.data-card {
+  flex: 1;
+  text-align: center;
+  font-weight: bold;
+}
+
+.data-number {
+  font-size: 40px;
+  font-weight: bold;
+}
+
+/* home */
+#steps-area {
+  display: flex;
+}
+
+.step-card {
+  flex: 1;
+  text-align: center;
+}
+
+#button-area {
+  text-align: center;
+  margin: 10px;
+}
+
+/* custom button from the getcsscan resource for priority button */
+.priority-button {
+  background-color: #3dd1e7;
+  border: none;
+  box-sizing: border-box;
+  color: #000000;
+  cursor: pointer;
+  display: flex;
+  font-family: sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  justify-content: center;
+  line-height: 1.75rem;
+  margin: 0 auto;
+  max-width: 460px;
+  padding: 0.75rem 1.65rem;
+  position: relative;
+  transform: rotate(-2deg);
+  width: 100%;
+}
+
+.priority-button:after {
+  content: "";
+  position: absolute;
+  border: 1px solid #000000;
+  bottom: 4px;
+  left: 4px;
+  width: calc(100% - 1px);
+  height: calc(100% - 1px);
+}
+
+.priority-button:hover:after {
+  bottom: 2px;
+  left: 2px;
+}
+
+@media (min-width: 768px) {
+  .priority-button {
+    padding: 0.75rem 3rem;
+    font-size: 1.25rem;
+  }
+}
+
+/* about */
+.about-box {
+  /* four boxes */
+  flex: 1 1 45%;
+}
+
+/* watchlist */
+.watch-item {
+  display: inline-block;
+  background-color: beige;
+  border: 1px solid silver;
+  border-radius: 10px;
+  padding: 2px;
+  margin: 2px;
+}
+
+#watchInput {
+  width: 85%;
+}
+
+/* priority table */
+#priorityTable {
+  background-color: white;
+  border: 2px solid gray;
+}
+
+#priorityTable th,
+#priorityTable td {
+  border: 2px solid gray;
+  padding: 3px;
+}
+
+/* custom button from the getcsscan resource for mark as fixed button */
+.fixed-button {
+  background-color: #4d4ae8;
+  background-image: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.15),
+    rgba(255, 255, 255, 0)
+  );
+  border: 1px solid #4d4ae8;
+  border-radius: 1rem;
+  box-shadow:
+    rgba(255, 255, 255, 0.15) 0 1px 0 inset,
+    rgba(46, 54, 80, 0.075) 0 1px 1px;
+  box-sizing: border-box;
+  color: #ffffff;
+  cursor: pointer;
+  font-family: sans-serif;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.5;
+  padding: 0.5rem 1rem;
+  transition:
+    color 0.15s ease-in-out,
+    background-color 0.15s ease-in-out,
+    border-color 0.15s ease-in-out,
+    box-shadow 0.15s ease-in-out;
+}
+
+.fixed-button:hover {
+  background-color: #3733e5;
+  border-color: #3733e5;
+}
+
+.fixed-button:active {
+  background-color: #3e3bba;
+  background-image: none;
+  border-color: #3a38ae;
+  box-shadow: rgba(46, 54, 80, 0.125) 0 3px 5px inset;
+}
+
+/* chart */
+#chartDiv {
+  position: relative;
+  height: 320px;
+}
+
+/* audio box */
+#audio-box {
+  width: 1000px;
+  margin: auto;
+  padding: 7px;
+  background-color: cornflowerblue;
+  color: black;
+  border-radius: 10px;
+  border: 2px solid gray;
+}
+
+#audio-box button {
+  background-color: white;
+  border-radius: 10px;
+  font-weight: bold;
+  padding: 10px;
+  width: 49%;
+}
+
+#audio-box button:hover {
+  border: 3px solid black;
+}
