@@ -1,5 +1,5 @@
 # Vulnerability Education Patch Priority (VEPP)
-**Link to deloyed site (and in ELMS comments):** https://vepp-deploy.vercel.app/
+**Link to deployed site (and in ELMS comments):** https://vepp-deploy.vercel.app/
 
 ## Description
 VEPP uses CISA's Known Exploited Vulnerability API catalog to help IT staff at schools to decide which vulnerabilities are applicable to their systems, and which to fix first. The IT staff would indicate their vendor and product to add to the watchlist. Then, the Priority List would show which vulnerabilities to fix first. Once they fix them, they mark them as fixed, and their progress is updated. VEPP has three pages, one is Home which has an overview on how to use VEPP, a Priority List page which is where the main features lay, and an About page for additional information.
@@ -50,7 +50,7 @@ b. Deploy on Vercel
 
 ## Manual Testing
 1. Open `/kev` and `/watchlist` to ensure a proper JSON return
-2. In the Priority List, add a vendor and see the data update, ensure that it is there after refresh and that the values are correct
+2. In the Priority List, add a vendor and see the data update; ensure that it is there after refresh and that the values are correct
 3. Click **Marked as Fixed** in the Priority List and see the "Fixed so far" card update correctly, and see the table update
 4. View the Vendor Chart
 5. Test Navigation by turning on Listening and navigating to a page verbally
@@ -59,7 +59,7 @@ b. Deploy on Vercel
 | Method | Route | What it does |
 | --- | --- | --- |
 | GET | `/` | Serves Home page |
-| GET | `/kev` | Fetches CISA KEV feed, trims, scores, sorts priority and date added, and returns `{ count, dateReleased, vendorCounts, vulnerabilities }` |
+| GET | `/kev` | Fetches CISA KEV feed, trims, scores, sorts by priority and date added, and returns `{ count, dateReleased, vendorCounts, vulnerabilities }` |
 | GET | `/watchlist` | Reads watchlist items from Supabase |
 | POST | `/watchlist` | Adds items to Supabase. Body: `{ "watchItem": "Microsoft" }` |
 | GET | `/fixed` | Reads all fixed CVE ids from Supabase |
@@ -69,7 +69,7 @@ b. Deploy on Vercel
 - One bug is that there is currently no way to remove a vendor from the watchlist within the web app itself; it can only be removed in Supabase directly in the table.
 - Another bug is that the web app is shared with anyone and everyone
 - Another bug is that there is no real security in this app yet
-- So, a development in the future would be having seprated accounts
-- Another development would be adding more quality of life improvements, such as removing the vendor within the VEPP app, and having filters and pagination rather than a limited top 5 visible list.
+- So, a development in the future would be having separate accounts
+- Another development would be adding more quality-of-life improvements, such as removing the vendor within the VEPP app, and having filters and pagination rather than a limited top 5 visible list.
 - More voice commands could be added
 - Automated tests can be added
