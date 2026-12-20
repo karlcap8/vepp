@@ -5,7 +5,7 @@
 VEPP uses CISA's Known Exploited Vulnerability API catalog to help IT staff at schools to decide which vulnerabilities are applicable to their systems, and which to fix first. The IT staff would indicate their vendor and product to add to the watchlist. Then, the Priority List would show which vulnerabilities to fix first. Once they fix them, they mark them as fixed, and their progress is updated. VEPP has three pages, one is Home which has an overview on how to use VEPP, a Priority List page which is where the main features lay, and an About page for additional information.
 
 ## Target Browsers
-The target browsers are primarily those on a computer, with operating systems such as Windows and macOS. The tested browsers have worked with VEPP, which were Google Chrome and Microsoft Edge.
+The target browsers are primarily those on a computer, with operating systems such as Windows and macOS. The tested browsers have worked with VEPP, which were Google Chrome and Microsoft Edge. iOS and Android broswers were not tested nor targeted. 
 
 # Developer Manual
 
@@ -31,7 +31,7 @@ VEPP is deployed on Vercel, with its backend in `index.js`, which is connected t
        i. watch_item
    b. public.fixed_items
        i. cve_id
-7. Create a `.env` in the root:
+6. Create a `.env` in the root:
    ```
    SUPABASE_URL=____
    SUPABASE_KEY=____
@@ -51,7 +51,7 @@ b. Deploy on Vercel
 ## Manual Testing
 1. Open `/kev` and `/watchlist` to ensure a proper JSON return
 2. In the Priority List, add a vendor and see the data update; ensure that it is there after refresh and that the values are correct
-3. Click **Marked as Fixed** in the Priority List and see the "Fixed so far" card update correctly, and see the table update
+3. Click **Mark as Fixed** in the Priority List and see the "Fixed so far" card update correctly, and see the table update
 4. View the Vendor Chart
 5. Test Navigation by turning on Listening and navigating to a page verbally
 
